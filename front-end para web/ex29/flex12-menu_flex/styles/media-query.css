@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+@media screen and (max-width: 564px) {
+    header, header > nav{
+        width: auto;
+        flex-flow: column nowrap;
+        flex: auto;
+        justify-content: center;
+    }
+    header h1{
+        text-align: center;
+        flex-basis: 60px;
+    }
+
+    header > nav > a{
+        width: 85vw;
+    }
+
+    main{
+        margin: auto;
+        margin-top: 20px;
+        width: 90vw;
+    }
+}
