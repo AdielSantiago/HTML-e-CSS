@@ -25,20 +25,19 @@ header{
 }
 
 header > h1{
-    border: 1px dotted black;
     margin-bottom: 10px;
     flex: 0 0 200px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.267);
 }
 
 header > nav{
     width: 700px;
-    border: 1px dotted black;
     display: flex;
     flex-flow: row nowrap;
     justify-content: flex-end;
 }
 header > nav > a{
-    background-color: rgb(70, 69, 69);
+    background-color: rgb(51, 51, 51);
     text-decoration: none;
     text-align: center;
     color: white;
@@ -46,6 +45,7 @@ header > nav > a{
     padding-right: 10px;
     margin: 5px;
     border-radius: 4px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.172);
     flex-grow: 1;
     transition: background-color 280ms;
 }
@@ -62,4 +62,14 @@ main{
     padding: 10px;
     border-radius: 10px;
     box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.288);
+}
+
+main > h2{
+    padding: 8px;
+}
+main > p{
+    line-height: 1.5em;
+    text-align: justify;
+    text-indent: 30px;
+    margin-bottom: 15px;
 }
