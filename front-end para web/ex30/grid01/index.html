@@ -7,17 +7,12 @@
 
     <style>
         div.container{
-            text-align: center;
             border: 3px solid blue;
-            height: 600px;
             display: grid;
-            grid-template-columns: 100px 100px 100px  ;
-            grid-template-rows: 100px 100px 100px;
-            align-items: stretch;
-            justify-items: stretch;
-            align-content: stretch;
-            justify-content: center;
+            grid-template: 100px 100px 100px / auto auto auto;
             
+            place-items: start center;
+            place-content: start end;
         }
 
         div.itens{
@@ -35,6 +30,9 @@
         <div class="itens">E</div>
         <div class="itens">F</div>
         <div class="itens">G</div>
+        <div class="itens">H</div>
+        <div class="itens">I</div>
+        
     </div>
 
     </div>
