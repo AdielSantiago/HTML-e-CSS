@@ -8,11 +8,12 @@
     <style>
         div.container{
             border: 3px solid blue;
+            height: 250px;
             display: grid;
-            grid-template: 100px 100px 100px / auto auto auto;
-            
+            grid-template: repeat(3, auto) / repeat(3, auto);
+            gap: 10px;
             place-items: start center;
-            place-content: start end;
+            place-content: space-between end;
         }
 
         div.itens{
@@ -31,7 +32,6 @@
         <div class="itens">F</div>
         <div class="itens">G</div>
         <div class="itens">H</div>
-        <div class="itens">I</div>
         
     </div>
 
