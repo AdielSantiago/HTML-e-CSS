@@ -301,6 +301,10 @@ article h2 i {
   border-radius: 8px;
 }
 
+#projeto-container .descricao{
+  padding-top: 25px;
+}
+
 /* =========================================
                     FOOTER
    ========================================= */
